@@ -1,0 +1,240 @@
+/* Custom properties for the 5 themes */
+
+:root {
+  --font-family: 'Roboto', sans-serif;
+}
+
+/* Strict rounded-corner reset and font family enforcement */
+* {
+  border-radius: 0 !important;
+  font-family: var(--font-family);
+  box-sizing: border-box;
+}
+
+/* 1. CLARO (Light Theme) */
+body.theme-light {
+  --bg-primary: #ffffff;
+  --bg-secondary: #f3f4f6;
+  --bg-sidebar: #1e293b;
+  --text-sidebar: #94a3b8;
+  --text-sidebar-active: #ffffff;
+  --bg-sidebar-hover: #334155;
+  --bg-sidebar-active: #2563eb;
+  --border-color: #e5e7eb;
+  --text-primary: #111827;
+  --text-secondary: #4b5563;
+  --accent: #2563eb;
+  --accent-hover: #1d4ed8;
+  --accent-text: #ffffff;
+  --card-bg: #ffffff;
+  --shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  --input-bg: #ffffff;
+  --input-border: #d1d5db;
+  --input-text: #111827;
+}
+
+/* 2. OSCURO (Dark Theme) */
+body.theme-dark {
+  --bg-primary: #121212;
+  --bg-secondary: #1e1e1e;
+  --bg-sidebar: #1e1e1e;
+  --text-sidebar: #a0a0a0;
+  --text-sidebar-active: #ffffff;
+  --bg-sidebar-hover: #2d2d2d;
+  --bg-sidebar-active: #3b82f6;
+  --border-color: #2d2d2d;
+  --text-primary: #e0e0e0;
+  --text-secondary: #a0a0a0;
+  --accent: #3b82f6;
+  --accent-hover: #2563eb;
+  --accent-text: #ffffff;
+  --card-bg: #1e1e1e;
+  --shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+  --input-bg: #121212;
+  --input-border: #444444;
+  --input-text: #e0e0e0;
+}
+
+/* 3. AZUL PASTEL (Pastel Blue Theme) */
+body.theme-pastel-blue {
+  --bg-primary: #f0f5fa;
+  --bg-secondary: #e1edf8;
+  --bg-sidebar: #b9d5ec;
+  --text-sidebar: #385a80;
+  --text-sidebar-active: #1e3550;
+  --bg-sidebar-hover: #a1c6e4;
+  --bg-sidebar-active: #ffffff;
+  --border-color: #c7dbec;
+  --text-primary: #1e3550;
+  --text-secondary: #4f7396;
+  --accent: #5c93c4;
+  --accent-hover: #4678a6;
+  --accent-text: #ffffff;
+  --card-bg: #ffffff;
+  --shadow: 0 2px 4px rgba(92, 147, 196, 0.05);
+  --input-bg: #ffffff;
+  --input-border: #b9d5ec;
+  --input-text: #1e3550;
+}
+
+/* 4. ROJO PASTEL (Pastel Red Theme) */
+body.theme-pastel-red {
+  --bg-primary: #faf5f5;
+  --bg-secondary: #f5e6e6;
+  --bg-sidebar: #f5c4c4;
+  --text-sidebar: #803838;
+  --text-sidebar-active: #501e1e;
+  --bg-sidebar-hover: #f0abab;
+  --bg-sidebar-active: #ffffff;
+  --border-color: #f0c7c7;
+  --text-primary: #501e1e;
+  --text-secondary: #964f4f;
+  --accent: #c45c5c;
+  --accent-hover: #a64646;
+  --accent-text: #ffffff;
+  --card-bg: #ffffff;
+  --shadow: 0 2px 4px rgba(196, 92, 92, 0.05);
+  --input-bg: #ffffff;
+  --input-border: #f5c4c4;
+  --input-text: #501e1e;
+}
+
+/* 5. AZUL OSCURO (Dark Blue Theme) */
+body.theme-dark-blue {
+  --bg-primary: #070b19;
+  --bg-secondary: #0f172a;
+  --bg-sidebar: #0f172a;
+  --text-sidebar: #64748b;
+  --text-sidebar-active: #38bdf8;
+  --bg-sidebar-hover: #1e293b;
+  --bg-sidebar-active: #38bdf8;
+  --border-color: #1e293b;
+  --text-primary: #f8fafc;
+  --text-secondary: #94a3b8;
+  --accent: #0284c7;
+  --accent-hover: #0369a1;
+  --accent-text: #ffffff;
+  --card-bg: #0f172a;
+  --shadow: 0 4px 6px rgba(0, 0, 0, 0.4);
+  --input-bg: #070b19;
+  --input-border: #1e293b;
+  --input-text: #f8fafc;
+}
+
+/* Base Body Styles */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-family);
+  font-size: 15px;
+  line-height: 1.5;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Typography elements */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin-top: 0;
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+/* Layout Core Elements */
+.dashboard-container {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+}
+
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+  background-color: var(--bg-secondary);
+  transition: margin-left 0.3s ease, background-color 0.3s ease;
+}
+
+.content-body {
+  flex: 1;
+  padding: 24px;
+  overflow-y: auto;
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-secondary);
+}
+
+/* Common UI Components Styles (Flat, Sharp edges) */
+.card {
+  background-color: var(--card-bg);
+  border: 1px solid var(--border-color);
+  padding: 24px;
+  margin-bottom: 24px;
+  box-shadow: var(--shadow);
+  color: var(--text-primary);
+}
+
+.card-title {
+  font-size: 18px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 10px;
+}
+
+/* Utility layout grid */
+.grid-cols-4 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.grid-cols-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+@media (max-width: 1024px) {
+  .grid-cols-4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+
+  .grid-cols-4,
+  .grid-cols-2 {
+    grid-template-columns: 1fr;
+  }
+}
+
+.mi-logo {
+  stroke: var(--text-primary);
+}
+
+.mi-logo * {
+  stroke: var(--text-primary);
+}
